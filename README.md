@@ -132,4 +132,10 @@ I'm seeking **Data Engineer**, **Senior Database Developer** or **Data Architect
 
 ---
 
+## 📄 License
+
+Released under the **GNU General Public License v3.0** (see `LICENSE`). Starter code, templates and other third party material from courses keep their original licenses.
+
+---
+
 **Last Updated:** October 2026
