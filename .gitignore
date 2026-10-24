@@ -12,3 +12,4 @@ chrome_profile/
 .venv/
 __pycache__/
 **/Prod/
+**/Prod_bck/

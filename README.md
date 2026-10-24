@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Antonio Di Felice
 
-**Senior Database Architect --> Data Engineer | 25+ Years Oracle Expertise | Expanding into Modern Data Technologies**
+**Senior Database Architect → Data Engineer | 25+ Years Oracle Expertise | Databricks Certified (Associate and Professional)**
 
 📍 Based in Italy | 🌐 Remote-first | 💬 English (C1), Spanish (C1)
 
@@ -8,19 +8,28 @@
 
 ## 🎯 About This Repository
 
-This repository documents my journey **expanding from traditional database engineering excellence into modern cloud-native and data technologies**.
+This repository collects eight self-contained Python projects, each covering a different skill: data analysis, web scraping, REST API integration, web development with a relational database, desktop GUIs and file processing.
 
-After 25 years architecting enterprise Oracle database solutions, I'm actively building hands-on expertise in Python, cloud platforms, and modern data stack while leveraging my deep database foundations.
+It is the Python side of my transition from traditional database engineering to Data Engineering. My data engineering projects are collected in a dedicated repository: **[DataEngineeringPortfolio](https://github.com/Antdfl/DataEngineeringPortfolio)**.
 
-**Why public learning?** Because the best way to master new technologies is to build real projects, share knowledge, and engage with the developer community.
+**Why public?** Because building in the open creates accountability, invites feedback and shows real work better than a line on a resume.
+
+---
+
+## 🤝 How I Work on These Projects
+
+For the projects in this repository I do the **analysis, the design and the end to end testing**. The code is developed with **Claude Code**, working from my analysis and design documents. Each project folder contains those documents (`README.md`) and a `retrospective.md` with what I learned.
+
+I mention it openly because AI assisted development is part of how I work today, and because what I bring is the judgement around the code: what to build, how to model the data, and how to verify that it works.
 
 ---
 
 ## 💼 Professional Background
 
-**25 years** designing, implementing, and optimizing **mission-critical database systems** for Public Utilities (energy, gas, water) serving 500k+ customers:
+**25 years** designing, implementing and optimizing **mission-critical database systems** for Public Utilities (energy, gas, water) serving 500k+ customers:
 
 ### Core Expertise
+
 - **Database Architecture:** Oracle 8i through 19c (production), complete lifecycle management
 - **Performance Engineering:** Query optimization (70% improvement achieved), execution plan analysis, indexing strategies
 - **Data Modeling:** E-R diagrams, normalization, physical database design for enterprise scale
@@ -28,109 +37,40 @@ After 25 years architecting enterprise Oracle database solutions, I'm actively b
 - **Mission-Critical Systems:** 99.9% uptime, <5% defect rate, regulatory compliance (ARERA)
 
 ### Current Tech Stack
-- **Databases:** Oracle 19c (expert), PL/SQL, SQL optimization
-- **Modern Tools:** Python (intermediate, active development), Git, Oracle APEX
-- **Integration:** REST APIs, data pipelines, system integration patterns
+
+- **Databases:** Oracle 19c (expert), PL/SQL, SQL optimization, PostgreSQL
+- **Data Engineering:** Databricks and Apache Spark (certified), Python (intermediate) with Pandas
+- **In progress:** dbt and Airflow
+- **Web and APIs:** Flask, SQLAlchemy, REST API integration
+- **Tools:** Git, GitHub Copilot, Claude Code, Oracle APEX
 - **Methodologies:** Agile/Scrum (Professional Scrum Developer I certified)
 
-### Recent Certifications (2024-2026)
-- 🏅 **Oracle Cloud Infrastructure 2024 Generative AI Certified Professional** (July 2025)
-- 🏅 **Oracle APEX Professional** (2024)
+### Certifications
+
+- 🏅 **Databricks Certified Professional Data Engineer** (September 2026)
+- 🏅 **Databricks Certified Data Engineer Associate** (July 2026)
+- 🏅 **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** (July 2025)
 - 🏅 **GitHub Copilot Certification** (July 2025)
-- 🏅 **Cambridge Advanced (CAE) - C1 English**
-- 🏅 **DELE C1 (by Instituto Cervantes) - C1 Spanish** (February 2026)
-- 🏅 **100 Days of Code: The Complete Python Pro Bootcamp** (April 2026)
-  
----
-
-## 🚀 Current Learning Focus (2026)
-
-**Expanding Skills in Modern Technologies:**
-
-### Active Learning
-- 🐍 **Python for Data Engineering:** Pandas, API consumption, data processing pipelines
-- ☁️ **Cloud Platforms:** AWS, Oracle Cloud Infrastructure, cloud-native patterns
-- 🔧 **Modern Data Stack:** Learning dbt, Airflow, and distributed processing concepts
-- 🤖 **AI/ML Foundations:** Applying OCI AI certification to practical use cases
-
-### Why This Matters
-Combining **25 years of database architecture expertise** with **modern cloud-native technologies** creates unique value:
-- Deep understanding of data modeling, optimization, and quality from decades of experience
-- Fresh perspective on modern tools and platforms through active hands-on learning
-- Ability to bridge legacy enterprise systems with modern data architectures
-
-## 💡 What I Bring to the Table
-
-### Technical Strengths
-- **Deep Database Expertise:** 25 years Oracle architecture, optimization, and data modeling
-- **Performance Focus:** Proven track record optimizing systems (70% query improvement, 20% cycle reduction)
-- **Quality Mindset:** Consistently low defect rates (<5%) through rigorous testing and best practices
-- **Integration Experience:** Complex system integrations, API design, data pipeline architecture
-- **Modern Learning:** Actively expanding into Python, cloud, and contemporary data technologies
-
-### Professional Skills
-- **Technical Leadership:** Mentored 10+ developers, established coding standards, knowledge sharing
-- **Cross-Functional Collaboration:** Proven ability working with business analysts, PMs, and stakeholders
-- **Problem Solving:** Analytical approach to complex database and integration challenges
-- **Continuous Growth:** Recent certifications demonstrate commitment to staying current with technology
-
----
-
-## 🎓 Why Modern Technologies?
-
-After 25 years mastering Oracle and traditional RDBMS:
-- 🌐 **Expand Impact:** Apply database expertise to cloud-native and distributed systems
-- 🔧 **Stay Current:** Embrace modern tools while leveraging proven database foundations
-- 🤝 **Bridge Worlds:** Connect enterprise database excellence with contemporary data platforms
-- 📚 **Keep Growing:** Technology evolves, and so do I
-
-**I don't abandon my Oracle expertise—I enhance it with modern capabilities.**
-
----
-
-## 📫 Let's Connect
-
-- 💼 [LinkedIn](https://linkedin.com/in/antonio-c-di-felice)
-- 📧 antonio.difelice@tiscali.it
-- 🐙 [GitHub](https://github.com/Antdfl) (you're already here!)
-
----
-
-## 🌱 Open to Opportunities
-
-I'm seeking **Senior Database Developer**, **Database Architect**, or **Backend Engineer** roles in **remote-first** companies offering:
-
-**What I Offer:**
-- 25 years proven Oracle database architecture expertise
-- Mission-critical system experience (500k+ users, 99.9% uptime)
-- Performance optimization track record (70% improvements achieved)
-- Active expansion into modern technologies (Python, cloud, modern data stack)
-- Strong collaboration and mentoring capabilities
-
-**What I'm Looking For:**
-- Full remote or hybrid (maximum 1 office visit per month)
-- Collaborative teams valuing both experience and continuous learning
-- Opportunities to apply database expertise while growing modern tech skills
-- Professional development support (certifications, training, conferences)
-- International environment (to leverage English C1, Spanish C1)
-
-**Availability:** Negotiable notice period
+- 🏅 **Oracle APEX Professional** (2024)
+- 🏅 **Professional Scrum Developer I** (2019)
+- 🏅 **100 Days of Code: The Complete Python Pro Bootcamp** (Udemy, April 2026)
+- 🏅 **Cambridge Advanced (CAE), C1 English**
+- 🏅 **DELE C1, Instituto Cervantes, C1 Spanish** (February 2026)
 
 ---
 
 ## 📂 Repository Structure
 
-This portfolio is organized around **Python skill areas**, each section designed to demonstrate a specific competency relevant to data engineering and backend development.
-
 ```
 MyProfessionalPortfolio/
-├── data-engineering/        # ETL pipelines, Pandas workflows, data quality checks
-├── api-integration/         # REST API consumption, authentication, multi-API orchestration
-├── web-development/         # Flask apps, RESTful APIs, Jinja2 templating, SQLAlchemy ORM
-├── automation/              # Web scraping (BeautifulSoup, Selenium), task scheduling
-├── databases/               # SQLite, SQLAlchemy CRUD, Flask-SQLAlchemy patterns
-├── algorithms/              # PCAP prep – data structures, modules, packages, cipher implementations
-└── mini-projects/           # Focused standalone scripts showcasing specific techniques
+├── AnalyseDataSpaceRace/         # Pandas analysis and visualisation of historical space missions (Jupyter notebook)
+├── CustomWebScraper/             # BeautifulSoup scraper: nutrition data for 9 foods exported to structured CSV files
+├── CustomWebAPIWebsite/          # Flask app chaining three external APIs: barcode image to product info, in 3 languages
+├── ToDoListFlaskWebsite/         # Multi-user Flask app with PostgreSQL, SQLAlchemy, login and email confirmation
+├── ConvertPDFtoAudiobook/        # Command-line tool: PDF to text, optional translation, MP3 output
+├── ImageWatermarkingDesktopApp/  # Tkinter and Pillow desktop app that adds a watermark to images
+├── TypingSpeedTest/              # Tkinter desktop app measuring words and characters per minute
+└── MyPortfolioWebsite/           # Static personal website (live: antoniodifelice.helioho.st)
 ```
 
 ### 📁 Project Folder Convention
@@ -139,25 +79,57 @@ Each folder in this repository represents a **distinct project**. Inside every p
 
 | File               | Purpose                                                                                                                       |
 |--------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| `README.md`        | **Analysis & Design** — problem statement, requirements, architecture decisions, technical approach, and implementation notes |
-| `retrospective.md` | **Lessons Learned** — what I learned from the project, open tasks and next steps, and areas to improve in future iterations   |
+| `README.md`        | **Analysis & Design**: problem statement, requirements, architecture decisions, technical approach, and implementation notes |
+| `retrospective.md` | **Lessons Learned**: what I learned from the project, open tasks and next steps, and areas to improve in future iterations   |
 
 This structure enforces deliberate reflection: not just *building* things, but understanding *why* choices were made and *what* to carry forward.
 
-> **Completed (June 29, 2026).** All portfolio projects listed above have been built and documented to showcase-quality standard.
+> **Completed (June 29, 2026).** All projects listed above have been built and documented.
 
 ---
 
-## 🔗 Related Repository: Data Engineering Portfolio
+## 💡 What I Bring to the Table
 
-New dedicated repository: **[DataEngineeringPortfolio](https://github.com/Antdfl/DataEngineeringPortfolio)**
+### Technical Strengths
 
-It collects projects applying 25+ years of database architecture expertise to modern data engineering — pipeline design, data quality frameworks, and cloud-native processing with Python, Spark, Databricks, dbt, and Airflow.
+- **Deep Database Expertise:** 25 years of Oracle architecture, optimization and data modeling
+- **Modern Data Platform Knowledge:** Databricks Certified at Associate and Professional level
+- **Performance Focus:** Proven track record optimizing systems (70% query improvement, 20% cycle reduction)
+- **Quality Mindset:** Consistently low defect rates (<5%) through rigorous testing and best practices
+- **Integration Experience:** Complex system integrations, API design, data pipeline architecture
+
+### Professional Skills
+
+- **Technical Leadership:** Mentored 10+ developers, established coding standards, knowledge sharing
+- **Cross-Functional Collaboration:** Worked with business analysts, PMs and stakeholders
+- **Problem Solving:** Analytical approach to complex database and integration challenges
+- **Continuous Growth:** Recent certifications and this portfolio show a steady commitment to learning
 
 ---
 
-> "Building on 25 years of database architecture excellence, expanding into modern technologies. Experienced professional, continuous learner."
+## 🌱 Open to Opportunities
+
+I'm seeking **Data Engineer**, **Senior Database Developer** or **Data Architect** roles in **remote-first** companies.
+
+**What I'm looking for:**
+
+- Full remote or hybrid (maximum 1 office visit per month)
+- Teams that value both depth of experience and continuous learning
+- Opportunities to apply database expertise while growing modern data engineering skills
+- Professional development support (certifications, training, conferences)
+- International environment (to use English C1 and Spanish C1)
+
+**Availability:** Negotiable notice period
 
 ---
 
-**Last Updated:** June 2026
+## 📫 Let's Connect
+
+- 💼 [LinkedIn](https://linkedin.com/in/antonio-c-di-felice)
+- 📧 antonio.difelice@tiscali.it
+- 🐙 [GitHub](https://github.com/Antdfl) (you're already here!)
+- 🧱 [Data Engineering Portfolio](https://github.com/Antdfl/DataEngineeringPortfolio)
+
+---
+
+**Last Updated:** October 2026
