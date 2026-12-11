@@ -150,6 +150,40 @@
             transform: translateX(0);
         }
 
+        /* Short viewports (e.g. 100% zoom on laptop screens): keep every menu item visible */
+        .sidebar {
+            overflow-y: auto;
+        }
+
+        @media (max-height: 950px) {
+            .logo {
+                margin-bottom: var(--spacing-md);
+            }
+
+            .nav-menu li {
+                margin-bottom: 4px;
+            }
+
+            .nav-menu a {
+                padding: 8px var(--spacing-md);
+            }
+
+            .sidebar-bottom {
+                padding-top: var(--spacing-md);
+            }
+        }
+
+        @media (max-height: 700px) {
+            .sidebar {
+                padding-top: var(--spacing-md);
+                padding-bottom: var(--spacing-md);
+            }
+
+            .nav-menu a {
+                padding: 6px var(--spacing-md);
+            }
+        }
+
         @media (max-width: 768px) {
             .sidebar {
                 width: 100%;
@@ -570,6 +604,10 @@
         /* ========================================
            SECTIONS
            ============================================= */
+        #contact-info {
+            scroll-margin-top: 100px;
+        }
+
         section {
             padding: var(--spacing-xxl) var(--spacing-lg);
             scroll-margin-top: 100px;
@@ -672,7 +710,8 @@
 
         .card-meta {
             display: flex;
-            gap: var(--spacing-md);
+            flex-wrap: wrap;
+            gap: var(--spacing-xs) var(--spacing-md);
             margin-top: var(--spacing-md);
             padding-top: var(--spacing-md);
             border-top: 1px solid var(--light-border);
@@ -682,6 +721,30 @@
 
         body.dark-mode .card-meta {
             border-top-color: var(--dark-border);
+        }
+
+        .card-meta span {
+            white-space: nowrap;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            background: #DFF3E6;
+            color: #1E6B3A;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        body.dark-mode .status-badge {
+            background: rgba(76, 175, 110, 0.18);
+            color: #7FD6A0;
         }
 
         /* ========================================
@@ -820,6 +883,23 @@
         .certification:hover {
             transform: translateX(5px);
             box-shadow: 0 8px 20px rgba(116, 141, 174, 0.2);
+        }
+
+        .cert-group-title {
+            color: var(--muted-indigo);
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: var(--spacing-lg) 0 var(--spacing-md);
+        }
+
+        .cert-group-title:first-child {
+            margin-top: 0;
+        }
+
+        body.dark-mode .cert-group-title {
+            color: var(--soft-blue);
         }
 
         .cert-icon {
@@ -1017,7 +1097,7 @@
          ============================================= -->
     <aside class="sidebar" id="sidebar">
         <!-- Logo -->
-        <a href="#" class="logo">
+        <a href="#hero" class="logo">
             <div class="logo-icon">
                 <i class="fas fa-user"></i>
             </div>
@@ -1064,7 +1144,7 @@
                     </a>
                 </li>
                 <li>
-                    <a href="#contact" class="nav-link">
+                    <a href="#contact-info" class="nav-link" data-section="contact">
                         <span class="nav-icon"><i class="fas fa-envelope"></i></span>
                         <span>Contact</span>
                     </a>
@@ -1154,7 +1234,7 @@
                                     <i class="fas fa-rocket" style="color: #48CAE4;"></i> Modern Technologies Focus
                                 </h3>
                                 <p class="card-text">
-                                    Actively expanding into Python, Oracle Cloud, and modern data stack. Combining 25 years of database architecture expertise with hands-on learning in contemporary technologies for unique value creation.
+                                    Now focused on data engineering with Databricks (Certified Data Engineer Professional), Python and the modern data stack. Combining 25+ years of database architecture with production-style data engineering projects.
                                 </p>
                             </div>
                         </div>
@@ -1332,6 +1412,7 @@
                 <p class="section-subtitle">Professional Development & Recognition</p>
 
                 <div class="mt-xl">
+                    <h3 class="cert-group-title">Technical</h3>
                     <div class="certification fade-in">
                         <div class="cert-icon">
                             <i class="fas fa-database"></i>
@@ -1357,7 +1438,7 @@
                             <i class="fas fa-cloud"></i>
                         </div>
                         <div class="cert-details">
-                            <h4>Oracle Cloud Infrastructure 2024 Generative AI Certified Professional</h4>
+                            <h4>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</h4>
                             <p>Certified in OCI AI capabilities and modern cloud technologies | July 2025</p>
                         </div>
                     </div>
@@ -1374,14 +1455,25 @@
 
                     <div class="certification fade-in">
                         <div class="cert-icon">
-                            <i class="fas fa-language"></i>
+                            <i class="fas fa-code"></i>
                         </div>
                         <div class="cert-details">
-                            <h4>Cambridge Advanced English (CAE) - C1 Level</h4>
-                            <p>Advanced English language proficiency | Cambridge Certificate</p>
+                            <h4>Oracle APEX Professional</h4>
+                            <p>Enterprise application development platform expertise | 2024</p>
                         </div>
                     </div>
 
+                    <div class="certification fade-in">
+                        <div class="cert-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h4>Professional Scrum Developer I</h4>
+                            <p>Agile/Scrum methodology certification | 2019</p>
+                        </div>
+                    </div>
+
+                    <h3 class="cert-group-title">Languages</h3>
                     <div class="certification fade-in">
                         <div class="cert-icon">
                             <i class="fas fa-book"></i>
@@ -1394,11 +1486,11 @@
 
                     <div class="certification fade-in">
                         <div class="cert-icon">
-                            <i class="fas fa-tasks"></i>
+                            <i class="fas fa-language"></i>
                         </div>
                         <div class="cert-details">
-                            <h4>Professional Scrum Developer I</h4>
-                            <p>Agile/Scrum methodology certification | Certified</p>
+                            <h4>Cambridge Advanced English (CAE) - C1 Level</h4>
+                            <p>Advanced English language proficiency | Cambridge Certificate | September 2020</p>
                         </div>
                     </div>
                 </div>
@@ -1417,6 +1509,7 @@
                         <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop&auto=format" alt="Data Engineering Pipeline Project" class="card-img-top">
                         <div class="card-body">
                             <h5 class="card-title">Data Engineering Pipeline</h5>
+                            <span class="status-badge"><i class="fas fa-circle-check"></i> Completed &middot; December 2026</span>
                             <p class="card-text">
                                 UK Carbon Intensity Lakehouse built on Databricks. End-to-end data engineering pipeline ingesting UK carbon intensity data into a lakehouse architecture.
                             </p>
@@ -1429,6 +1522,10 @@
                             <div class="card-meta">
                                 <span><i class="fas fa-code"></i> Python</span>
                                 <span><i class="fas fa-database"></i> Databricks</span>
+                                <span><i class="fas fa-database"></i> SQL</span>
+                                <span><i class="fas fa-layer-group"></i> Delta Lake</span>
+                                <span><i class="fas fa-water"></i> Lakeflow Spark Declarative Pipelines</span>
+                                <span><i class="fas fa-chart-line"></i> Streamlit</span>
                             </div>
                         </div>
                     </div>
@@ -1583,12 +1680,12 @@
                                     <i class="fas fa-briefcase" style="color: #9ECAD6;"></i> What I'm Looking For
                                 </h4>
                                 <ul style="line-height: 1.8; margin-bottom: 0;">
-                                    <li>✓ Senior Database Developer / Architect roles</li>
-                                    <li>✓ Backend Engineer positions</li>
+                                    <li>✓ Data Engineer / Senior Data Engineer roles (Databricks, Spark)</li>
+                                    <li>✓ Database Architect / Senior Database Developer roles</li>
                                     <li>✓ Full remote or hybrid (max 1 office/month)</li>
                                     <li>✓ Collaborative teams valuing experience & learning</li>
                                     <li>✓ Professional development support</li>
-                                    <li>✓ International environment (leverage English/Spanish)</li>
+                                    <li>✓ International environment (English and Spanish, C1)</li>
                                 </ul>
                             </div>
                         </div>
@@ -1601,10 +1698,10 @@
                                     <i class="fas fa-star" style="color: #48CAE4;"></i> What I Offer
                                 </h4>
                                 <ul style="line-height: 1.8; margin-bottom: 0;">
-                                    <li>✓ 25+ years proven Oracle expertise</li>
-                                    <li>✓ Mission-critical system experience (500k+ users)</li>
-                                    <li>✓ 70% optimization track record</li>
-                                    <li>✓ Modern tech expansion (Python, Oracle Cloud)</li>
+                                    <li>✓ 25+ years of data pipelines and data modeling on mission-critical Oracle systems (500k+ customers)</li>
+                                    <li>✓ Databricks Certified Data Engineer Professional, with an end-to-end lakehouse project (see <a href="#portfolio">Portfolio</a>)</li>
+                                    <li>✓ Data quality and reconciliation for regulatory reporting</li>
+                                    <li>✓ 70% optimization track record (query and performance tuning)</li>
                                     <li>✓ Strong mentoring & collaboration</li>
                                     <li>✓ Commitment to continuous learning</li>
                                 </ul>
@@ -1747,7 +1844,7 @@
 
                 if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
                     navLinks.forEach(link => link.classList.remove('active'));
-                    const activeLink = document.querySelector(`.nav-link[href="#${section.id}"]`);
+                    const activeLink = document.querySelector(`.nav-link[href="#${section.id}"], .nav-link[data-section="${section.id}"]`);
                     if (activeLink) activeLink.classList.add('active');
                 }
             });
